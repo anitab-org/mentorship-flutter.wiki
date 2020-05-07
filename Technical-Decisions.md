@@ -3,6 +3,19 @@
 
 **Outstanding decisions to review and discuss:**
 - ...
+## May 2020 - The CI/Cd work flow.
+We successfully set-up Travis CI, with which we now have a pretty good work flow for contributions.
+We decided to use both Github actions and Travis. This is how a PR is handled on this repo:
+1) We have github actions to check building on PR, the checks conveniently show right below the PR
+2) Once we approve this PR and merge it to the develop branch travis will build the app and push it to the apk branch which can be found [here](https://github.com/anitab-org/mentorship-flutter/tree/apk)
+
+The build logs for Github actions can be found [here](https://github.com/anitab-org/mentorship-flutter/actions) and for Travis [here](https://travis-ci.com/github/anitab-org/mentorship-flutter)
+We have also setup constraints on when the CI/Cd will be triggered to prevent wasting resources. Refer the below links to see the yml file of both the workflows.
+* [Github action](https://github.com/anitab-org/mentorship-flutter/blob/develop/.github/workflows/main.yml)
+  1. Add this action to your repo [here](https://github.com/Techno-Disaster/Flutter-Mate)
+* [Travis](https://github.com/anitab-org/mentorship-flutter/blob/develop/.travis.yml)
+  1. The script used to push the apk to the apk branch can be found [here](https://github.com/anitab-org/mentorship-flutter/blob/develop/generate-apks.sh)
+
 
 ## April 2020 - Use Flutter Beta channel
 
